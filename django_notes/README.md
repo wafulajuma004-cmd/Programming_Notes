@@ -38,20 +38,9 @@ Sites built with Django include Instagram, Pinterest, Mozilla and Disqus.
 
 Django’s View plays the role the Controller plays in other frameworks’ MVC pattern.
 
-*Diagram: Every request passes through a URL, a view, then a template (request and response cycle · MVT)*
+![The Django request and response cycle: browser to URLconf to view, the view reading through the model to the database and rendering a template back to the browser](figures/django_mvt.png)
 
-+ Browser · the user
-+ URLconf · urls.py
-+ View · views.py
-+ Model · models.py
-+ Database · SQL tables
-+ Template · templates/\*.html
-+ Browser → URLconf: request
-+ URLconf → View: calls
-+ View → Model: query
-+ Model ↔ Database: SQL
-+ View → Template: data (context)
-+ Template → Browser: HTML response
+*The MVT request and response cycle.*
 
 The URLconf picks a view; the view asks models for data, which Django turns into SQL; the view then passes the data to a template, and the finished HTML goes back to the browser.
 

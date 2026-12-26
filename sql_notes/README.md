@@ -953,38 +953,9 @@ Prefer surrogate primary keys and keep natural identifiers as UNIQUE columns: ad
 
 ### 9.3 The `shule` entity-relationship diagram
 
-*Diagram: Marks joins students to subjects; each line is a foreign key (shule database · 5 tables, 4 relationships)*
+![The shule database: classes to students, teachers to subjects, and marks as the junction table joining students to subjects](figures/shule_erd.png)
 
-+ classes · class\_id (PK) · class\_name · grade
-+ teachers
-  + teacher\_id (PK)
-  + tsc\_number
-  + first\_name
-  + last\_name
-  + phone
-  + hired\_on
-+ students
-  + student\_id (PK)
-  + adm\_no
-  + first\_name
-  + last\_name
-  + gender
-  + date\_of\_birth
-  + class\_id (FK)
-  + fees\_balance
-+ subjects · subject\_id (PK) · subject\_name · teacher\_id (FK)
-+ marks (junction table)
-  + mark\_id (PK)
-  + student\_id (FK)
-  + subject\_id (FK)
-  + term
-  + year
-  + score
-+ PK = primary key, FK = foreign key. Each line runs from a parent table (1) to a child table (many).
-+ classes — students: 1 · many
-+ teachers — subjects: 1 · many
-+ students — marks (junction table): 1 · many
-+ marks (junction table) — subjects: 1 · many
+*The `shule` database: five tables, four foreign keys.*
 
 One class has many students and one teacher has many subjects. Students and subjects are many-to-many, so the `marks` table sits between them and holds a foreign key to each.
 
