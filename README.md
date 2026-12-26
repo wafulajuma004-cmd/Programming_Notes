@@ -1,52 +1,35 @@
-# Notebooks
+# Programming notes
 
-Ten Jupyter notebooks, one per section of the main notes. Every code cell is short
-and has an explanation above it, so you can read, run and change one idea at a time.
+Teaching notes written to be read and run. Each set comes as markdown (rendered
+here on GitHub), a Word file, a PDF, and — where the material is code — Jupyter
+notebooks with the datasets they need.
 
-## Running them
+Wafula Juma · December 2026
+
+| Folder / file | Covers |
+| --- | --- |
+| [`data_science_notes/`](data_science_notes/) | Python, statistics, pandas and NumPy, visualisation, SQL, machine learning, deep learning, tools, and six complete projects. Ten notebooks and five practice datasets built around genomics and proteomics examples. |
+| [`statsmodels_notes/`](statsmodels_notes/) | Statistical inference: regression summaries, assumption checks, ANOVA, logistic and count models, mixed effects, robust and quantile regression, multiple testing correction, power analysis and time series forecasting. One notebook, all datasets included. |
+| `Django notes from basics to advanced.*` | Django from installation to deployment. |
+| `SQL notes from basics to advanced.*` | SQL from a first `SELECT` to window functions and query planning. |
+
+## Running the notebooks
 
 ```bash
-pip install notebook nbclassic numpy pandas scipy matplotlib seaborn scikit-learn
-cd notebooks
+pip install notebook nbclassic numpy pandas scipy matplotlib seaborn scikit-learn statsmodels
+cd data_science_notes/notebooks
 jupyter nbclassic
 ```
 
-Your browser opens at `http://localhost:8888`. Press **Shift+Enter** to run a cell.
+Press **Shift+Enter** to run a cell. Each notebook ends with exercises followed by
+a cell holding the answers; the statsmodels notebook keeps its datasets in its own
+folder, so it runs from there with no setup.
 
-For JupyterLab instead: `pip install jupyterlab` then `jupyter lab`.
+No Python installed? Upload any notebook to
+[Google Colab](https://colab.research.google.com) and it runs in a browser.
 
-No Python on your machine? Upload the notebooks to
-[Google Colab](https://colab.research.google.com) and they run in a browser.
+## A note on the numbers
 
-## Run this one first
-
-`00_setup_and_data.ipynb` builds the five practice datasets that every other
-notebook loads. Run it from top to bottom once. It writes the files into
-whichever folder you started Jupyter from.
-
-(Copies of the finished datasets are in `../data/` if you would rather not
-generate them.)
-
-| Notebook | Covers |
-| --- | --- |
-| `00_setup_and_data.ipynb` | builds the datasets, explained step by step |
-| `01_python.ipynb` | Python: types, loops, functions, collections, OOP, exceptions, files |
-| `02_statistics.ipynb` | averages, spread, probability, distributions, tests, linear algebra, calculus |
-| `03_numpy_pandas.ipynb` | arrays, DataFrames, cleaning, reshaping, grouping, EDA |
-| `04_visualisation.ipynb` | Matplotlib and Seaborn: every common chart type |
-| `05_sql.ipynb` | SQL on a real variant database: joins, grouping, CTEs, window functions |
-| `06_machine_learning.ipynb` | regression, classification, overfitting, evaluation, clustering, PCA |
-| `07_deep_learning.ipynb` | a neural network built from scratch, then CNNs, RNNs and attention |
-| `08_tools.ipynb` | Jupyter, Colab, VS Code, Git, dashboards |
-| `09_projects.ipynb` | six complete projects, question to finding |
-
-## How to work through them
-
-- Run every cell in order the first time. Then change the numbers and run again:
-  that is where the learning happens.
-- Each notebook ends with exercises, followed by a cell holding the answers.
-  Try them before looking.
-- If results stop making sense, use **Kernel > Restart & Run All**. Cells run out
-  of order are the commonest source of confusion.
-- `07_deep_learning.ipynb` checks whether PyTorch is installed and skips those
-  cells politely if not. Run it in Colab to try them.
+Every figure quoted in these notes came from an actual run of the code beside it,
+on the datasets in this repository. The datasets use a fixed random seed, so your
+output will match.
