@@ -1,0 +1,301 @@
+protein_id,organism,length_aa,mol_weight_kda,isoelectric_point,gravy,location,melting_temp_c
+P0001,T. thermophilus,298,34.34,5.82,-0.454,Membrane,60.27
+P0002,E. coli,128,12.3,6.61,-0.459,Secreted,48.7
+P0003,T. thermophilus,84,8.89,6.54,0.322,Membrane,66.95
+P0004,Human,168,18.76,4.86,0.187,Membrane,54.95
+P0005,Mouse,257,27.21,6.4,-0.399,Nucleus,45.71
+P0006,Human,859,96.64,8.8,-0.105,Secreted,48.41
+P0007,Mouse,413,46.79,7.16,-0.732,Nucleus,48.33
+P0008,Human,160,18.04,4.78,-0.951,Cytoplasm,47.32
+P0009,Human,96,13.25,4.47,-0.439,Nucleus,45.46
+P0010,Mouse,614,65.29,9.3,0.006,Nucleus,51.09
+P0011,Human,1020,112.19,6.66,0.375,Cytoplasm,50.49
+P0012,Mouse,459,51.04,5.83,0.013,Cytoplasm,49.71
+P0013,E. coli,151,15.24,6.39,-0.887,Cytoplasm,46.36
+P0014,Human,335,37.3,4.58,0.207,Membrane,50.05
+P0015,T. thermophilus,639,68.63,8.93,-0.197,Cytoplasm,61.46
+P0016,Mouse,291,33.05,6.21,0.371,Membrane,51.92
+P0017,E. coli,1175,130.84,8.85,-0.084,Nucleus,45.04
+P0018,E. coli,935,103.26,6.88,-0.067,Membrane,43.87
+P0019,E. coli,465,48.37,8.94,-0.274,Cytoplasm,44.42
+P0020,E. coli,1145,124.5,7.19,-0.132,Secreted,43.01
+P0021,E. coli,444,49.69,8.08,0.03,Nucleus,48.9
+P0022,Mouse,237,26.1,7.88,-0.622,Cytoplasm,46.5
+P0023,Human,1130,120.26,7.73,-0.438,Cytoplasm,44.27
+P0024,Human,1154,128.8,7.32,-1.382,Cytoplasm,41.11
+P0025,Mouse,430,47.5,6.45,-0.549,Cytoplasm,44.52
+P0026,Human,746,80.83,9.67,0.09,Membrane,51.04
+P0027,Human,274,31.63,5.44,-0.708,Secreted,45.4
+P0028,Human,798,86.76,6.81,0.366,Membrane,47.19
+P0029,Mouse,852,92.69,6.82,-0.322,Nucleus,46.51
+P0030,Human,875,96.79,7.4,-1.204,Nucleus,37.09
+P0031,Mouse,716,81.43,6.16,0.386,Membrane,46.7
+P0032,E. coli,868,97.92,7.27,-0.071,Membrane,48.7
+P0033,E. coli,701,77.65,6.55,-0.106,Cytoplasm,42.43
+P0034,Human,998,110.47,4.43,-0.813,Secreted,45.55
+P0035,Mouse,281,32.1,6.81,-0.288,Cytoplasm,51.5
+P0036,Mouse,621,66.42,5.15,0.187,Membrane,47.34
+P0037,Mouse,546,61.03,4.2,-0.179,Secreted,47.83
+P0038,E. coli,677,73.37,7.01,0.35,Membrane,51.49
+P0039,Human,239,26.77,7.53,-0.402,Cytoplasm,46.27
+P0040,T. thermophilus,442,48.28,7.59,-0.915,Nucleus,61.74
+P0041,Human,1148,127.03,7.65,-0.891,Cytoplasm,40.17
+P0042,E. coli,197,21.85,3.9,0.066,Membrane,48.28
+P0043,Mouse,791,82.4,4.76,-0.303,Cytoplasm,43.62
+P0044,Human,824,90.91,9.76,0.057,Membrane,47.79
+P0045,E. coli,611,68.17,5.23,-0.05,Secreted,50.25
+P0046,Human,117,13.54,7.72,-0.412,Cytoplasm,47.42
+P0047,E. coli,118,12.83,5.77,-0.686,Cytoplasm,43.61
+P0048,Mouse,388,45.14,6.92,-0.411,Nucleus,44.1
+P0049,Human,194,21.81,5.85,-0.21,Nucleus,49.37
+P0050,Human,185,21.01,7.64,-0.17,Cytoplasm,53.19
+P0051,E. coli,259,30.06,7.01,0.451,Cytoplasm,51.75
+P0052,Human,293,32.77,6.13,-0.568,Nucleus,45.59
+P0053,E. coli,1019,110.74,5.22,-0.329,Nucleus,46.52
+P0054,E. coli,795,83.79,7.2,-0.13,Nucleus,45.7
+P0055,E. coli,114,11.82,4.98,-0.309,Cytoplasm,47.36
+P0056,Human,783,87.27,7.44,-0.5,Nucleus,42.47
+P0057,E. coli,233,25.1,10.74,-0.92,Cytoplasm,48.91
+P0058,T. thermophilus,551,61.81,8.83,-0.504,Cytoplasm,54.43
+P0059,Human,122,13.64,7.88,-0.129,Membrane,50.99
+P0060,Human,180,21.73,6.67,-0.991,Cytoplasm,44.16
+P0061,Human,228,24.64,3.89,-0.618,Nucleus,45.59
+P0062,Human,565,62.85,4.82,-0.719,Secreted,49.1
+P0063,E. coli,598,66.54,8.72,-0.066,Nucleus,45.56
+P0064,Mouse,475,54.5,5.62,-0.06,Nucleus,46.16
+P0065,Mouse,774,82.58,5.75,-0.662,Cytoplasm,43.93
+P0066,Human,886,96.77,6.55,-0.404,Cytoplasm,45.87
+P0067,Human,896,99.83,5.21,-1.043,Cytoplasm,41.14
+P0068,Human,728,82.4,4.96,0.102,Membrane,43.56
+P0069,E. coli,691,76.37,6.72,0.46,Membrane,46.91
+P0070,Mouse,630,68.86,5.46,0.03,Cytoplasm,50.8
+P0071,Human,346,39.2,5.69,-0.585,Cytoplasm,46.46
+P0072,E. coli,625,70.05,5.63,0.121,Cytoplasm,49.11
+P0073,Human,91,9.47,7.58,-0.906,Nucleus,45.36
+P0074,Human,1162,128.32,6.45,-0.799,Nucleus,40.51
+P0075,Human,494,56.11,6.53,0.584,Membrane,54.55
+P0076,T. thermophilus,927,104.81,7.7,0.368,Secreted,62.3
+P0077,E. coli,1151,127.72,6.59,-0.103,Cytoplasm,43.88
+P0078,Mouse,636,70.03,6.38,0.284,Membrane,51.33
+P0079,Human,1045,114.87,7.51,-1.178,Nucleus,39.3
+P0080,Human,616,68.6,7.8,-1.109,Cytoplasm,41.61
+P0081,Mouse,228,24.91,6.58,-0.248,Secreted,48.12
+P0082,Human,109,12.27,6.92,-0.443,Cytoplasm,47.79
+P0083,T. thermophilus,231,23.82,5.63,-0.142,Membrane,64.16
+P0084,E. coli,1135,126.8,5.51,0.326,Membrane,51.99
+P0085,Mouse,612,65.61,7.95,-0.254,Secreted,47.38
+P0086,E. coli,437,47.42,7.47,0.078,Nucleus,42.62
+P0087,T. thermophilus,579,63.84,7.48,-0.245,Cytoplasm,62.52
+P0088,Mouse,366,43.25,7.22,0.791,Membrane,51.8
+P0089,Mouse,1055,115.42,6.87,0.303,Membrane,47.1
+P0090,T. thermophilus,1199,130.89,7.84,-0.346,Nucleus,59.43
+P0091,Human,175,18.42,8.2,0.726,Membrane,52.13
+P0092,E. coli,884,99.73,8.17,-0.691,Cytoplasm,43.57
+P0093,Human,455,45.83,6.65,0.826,Nucleus,53.02
+P0094,Mouse,133,13.13,8.88,-0.15,Secreted,47.51
+P0095,E. coli,1112,126.42,7.14,-0.148,Cytoplasm,42.59
+P0096,Mouse,149,17.28,7.75,-0.09,Nucleus,56.6
+P0097,Mouse,310,32.44,7.22,0.451,Secreted,48.77
+P0098,Mouse,108,11.82,7.17,0.617,Membrane,52.29
+P0099,Human,607,66.87,5.7,-0.942,Secreted,40.06
+P0100,Human,751,83.88,7.85,0.261,Cytoplasm,48.33
+P0101,Human,439,51.05,11.07,-0.436,Secreted,44.17
+P0102,Mouse,160,18.18,6.24,-0.257,Cytoplasm,47.23
+P0103,Mouse,210,22.29,6.91,-0.812,Nucleus,48.53
+P0104,Human,1125,124.93,6.13,-0.09,Nucleus,46.32
+P0105,E. coli,982,106.97,6.07,0.039,Membrane,47.65
+P0106,Human,1129,122.64,9.12,-0.26,Secreted,40.02
+P0107,Mouse,674,71.5,5.79,0.186,Membrane,52.64
+P0108,Mouse,691,73.66,6.09,0.47,Nucleus,46.14
+P0109,Human,960,104.26,4.42,0.493,Nucleus,51.95
+P0110,E. coli,770,82.93,5.66,-0.281,Nucleus,48.35
+P0111,Mouse,568,62.95,4.24,-0.274,Nucleus,48.07
+P0112,Human,406,42.86,7.75,-0.449,Cytoplasm,44.44
+P0113,T. thermophilus,623,63.81,11.0,0.142,Nucleus,63.46
+P0114,E. coli,151,15.04,6.25,-0.432,Secreted,46.49
+P0115,E. coli,295,31.74,4.3,0.131,Membrane,49.42
+P0116,E. coli,905,98.64,8.15,0.691,Membrane,48.52
+P0117,T. thermophilus,1052,118.0,5.71,-0.515,Cytoplasm,53.63
+P0118,Human,194,20.42,8.75,-0.315,Nucleus,50.77
+P0119,Mouse,188,22.0,6.38,-0.933,Cytoplasm,45.32
+P0120,Mouse,175,19.22,5.85,-0.018,Cytoplasm,48.01
+P0121,Human,966,106.2,6.53,0.476,Nucleus,46.64
+P0122,Human,428,45.83,7.94,-0.012,Cytoplasm,49.14
+P0123,Human,445,48.86,6.46,0.285,Cytoplasm,47.12
+P0124,E. coli,93,9.08,6.05,-0.038,Membrane,43.84
+P0125,E. coli,1169,128.85,6.5,-0.205,Nucleus,45.52
+P0126,E. coli,566,61.91,4.89,-0.677,Nucleus,46.32
+P0127,Human,973,105.61,7.4,-0.391,Cytoplasm,44.04
+P0128,Human,872,97.41,4.12,0.009,Nucleus,43.68
+P0129,Mouse,238,26.82,6.13,-0.259,Nucleus,48.23
+P0130,Mouse,977,106.8,7.94,-0.865,Nucleus,38.97
+P0131,T. thermophilus,696,76.78,7.25,-0.826,Nucleus,56.34
+P0132,E. coli,756,83.03,7.69,-0.852,Cytoplasm,41.69
+P0133,T. thermophilus,304,32.14,6.7,-0.103,Secreted,65.48
+P0134,E. coli,1028,113.19,8.55,0.526,Cytoplasm,47.08
+P0135,T. thermophilus,1123,122.6,8.19,0.245,Nucleus,60.37
+P0136,Mouse,535,57.43,7.47,-1.058,Cytoplasm,48.51
+P0137,Human,183,17.7,8.19,0.268,Nucleus,51.22
+P0138,Human,1030,112.76,7.93,0.075,Cytoplasm,47.03
+P0139,Human,1073,118.88,6.14,-0.918,Secreted,41.11
+P0140,Human,647,70.13,4.78,-0.421,Cytoplasm,44.24
+P0141,Human,728,83.86,7.43,0.138,Nucleus,42.17
+P0142,T. thermophilus,329,37.52,7.62,-0.08,Cytoplasm,65.79
+P0143,Human,155,19.01,8.44,-0.824,Cytoplasm,47.21
+P0144,T. thermophilus,1137,126.26,5.4,-0.056,Nucleus,59.78
+P0145,E. coli,620,70.98,5.44,-1.155,Nucleus,42.56
+P0146,Mouse,387,41.39,7.49,-0.389,Nucleus,48.74
+P0147,E. coli,856,90.32,6.69,0.155,Secreted,43.31
+P0148,Human,109,11.32,3.97,0.307,Membrane,49.32
+P0149,Mouse,169,19.43,7.36,-0.5,Secreted,44.48
+P0150,Human,351,38.84,4.02,0.056,Cytoplasm,53.25
+P0151,T. thermophilus,584,64.65,5.38,0.69,Membrane,67.61
+P0152,Human,490,55.88,8.83,0.224,Nucleus,43.43
+P0153,Human,289,32.36,9.54,0.05,Nucleus,45.26
+P0154,E. coli,473,53.23,4.98,0.133,Secreted,48.31
+P0155,E. coli,453,48.42,6.31,0.593,Membrane,49.38
+P0156,Mouse,667,71.73,6.86,-0.194,Secreted,43.25
+P0157,Mouse,710,80.52,9.47,0.336,Membrane,53.37
+P0158,Human,1069,117.74,6.06,-0.395,Cytoplasm,44.93
+P0159,E. coli,983,107.2,6.08,-0.185,Membrane,46.52
+P0160,Human,407,43.84,9.12,-0.682,Nucleus,43.91
+P0161,Human,1090,118.93,6.24,-0.413,Secreted,45.79
+P0162,Human,663,71.87,7.88,0.397,Membrane,47.98
+P0163,Human,290,29.98,4.58,0.276,Cytoplasm,49.24
+P0164,Human,460,48.35,6.54,-0.317,Cytoplasm,48.42
+P0165,Mouse,910,99.81,4.31,0.101,Cytoplasm,42.69
+P0166,Human,1000,109.11,5.22,0.132,Nucleus,50.52
+P0167,Human,499,56.55,8.06,-0.393,Cytoplasm,46.89
+P0168,Mouse,256,28.6,6.73,0.538,Membrane,54.33
+P0169,Human,294,32.74,6.32,-0.397,Nucleus,44.55
+P0170,E. coli,195,20.34,5.68,0.829,Membrane,50.23
+P0171,T. thermophilus,862,94.64,6.47,-0.046,Cytoplasm,58.46
+P0172,Mouse,643,71.27,7.25,-0.776,Nucleus,44.95
+P0173,T. thermophilus,585,65.42,8.27,-0.235,Cytoplasm,61.88
+P0174,Human,832,91.38,3.5,0.359,Secreted,46.95
+P0175,Human,1008,112.5,5.55,-0.372,Cytoplasm,41.94
+P0176,E. coli,970,106.71,7.04,-0.121,Cytoplasm,42.47
+P0177,E. coli,233,26.82,6.65,-0.082,Cytoplasm,48.62
+P0178,E. coli,740,80.67,7.41,-0.115,Membrane,45.42
+P0179,Human,1068,114.76,7.2,-0.096,Cytoplasm,43.63
+P0180,E. coli,946,104.46,6.34,-0.858,Nucleus,46.65
+P0181,Human,448,50.37,6.01,0.05,Membrane,48.2
+P0182,Human,519,57.95,6.43,0.73,Membrane,54.02
+P0183,Human,1077,119.1,8.52,-0.157,Cytoplasm,43.73
+P0184,T. thermophilus,116,12.24,5.7,-0.422,Cytoplasm,63.46
+P0185,Human,668,72.27,6.71,-0.121,Nucleus,46.7
+P0186,E. coli,210,23.93,7.08,-0.324,Cytoplasm,43.62
+P0187,Mouse,1081,119.55,9.14,0.305,Membrane,50.47
+P0188,E. coli,123,12.69,6.35,-0.037,Cytoplasm,49.02
+P0189,E. coli,106,13.32,8.24,-0.591,Nucleus,49.08
+P0190,E. coli,448,47.96,8.65,-0.284,Cytoplasm,45.19
+P0191,Human,304,32.56,6.7,-0.425,Nucleus,46.67
+P0192,Human,634,72.19,6.48,-0.934,Cytoplasm,41.56
+P0193,Mouse,415,46.95,6.31,-0.068,Membrane,51.16
+P0194,Human,479,52.15,6.42,0.327,Cytoplasm,50.17
+P0195,Human,712,78.75,8.08,-0.146,Secreted,47.49
+P0196,Human,707,78.0,7.15,-0.229,Membrane,49.65
+P0197,Human,1127,119.85,7.15,-0.916,Cytoplasm,44.72
+P0198,Human,618,66.62,5.11,-0.345,Cytoplasm,48.06
+P0199,Human,711,78.13,5.35,0.324,Cytoplasm,44.9
+P0200,T. thermophilus,839,91.76,10.02,-0.375,Cytoplasm,58.41
+P0201,Human,275,30.62,6.53,0.223,Cytoplasm,47.28
+P0202,T. thermophilus,826,92.55,5.64,-0.159,Secreted,62.88
+P0203,T. thermophilus,1045,114.47,8.95,-0.111,Nucleus,60.8
+P0204,Human,436,46.37,7.22,-0.834,Cytoplasm,41.44
+P0205,E. coli,279,31.18,7.67,0.075,Nucleus,48.71
+P0206,Mouse,467,50.88,6.59,-0.434,Cytoplasm,42.66
+P0207,E. coli,388,42.45,6.32,0.045,Secreted,48.5
+P0208,Human,735,80.41,6.55,-0.626,Cytoplasm,40.42
+P0209,Human,1047,118.53,4.73,0.371,Membrane,48.62
+P0210,Human,748,78.92,6.67,0.441,Membrane,49.72
+P0211,Mouse,220,23.62,7.24,-0.362,Cytoplasm,52.44
+P0212,T. thermophilus,432,47.51,9.58,-0.138,Cytoplasm,64.84
+P0213,E. coli,852,92.55,6.93,-0.407,Cytoplasm,43.91
+P0214,E. coli,449,50.74,3.5,-0.56,Secreted,48.01
+P0215,T. thermophilus,736,82.18,6.66,0.342,Nucleus,59.93
+P0216,E. coli,857,94.2,10.91,0.72,Membrane,47.04
+P0217,Human,448,48.87,8.1,-0.004,Membrane,49.02
+P0218,E. coli,805,88.38,5.58,0.527,Membrane,43.49
+P0219,Human,525,57.59,7.69,-0.597,Nucleus,45.42
+P0220,Human,231,25.29,5.69,-0.774,Nucleus,43.43
+P0221,Mouse,496,54.28,4.77,0.714,Membrane,51.12
+P0222,T. thermophilus,573,63.41,6.28,-0.982,Cytoplasm,56.09
+P0223,Human,82,10.15,6.94,0.071,Secreted,51.02
+P0224,Mouse,1079,116.84,3.99,-0.401,Cytoplasm,44.13
+P0225,Human,671,72.23,5.08,-0.385,Cytoplasm,49.28
+P0226,Human,120,10.58,6.82,0.464,Membrane,51.39
+P0227,Human,1052,117.02,6.19,-0.068,Cytoplasm,43.6
+P0228,E. coli,1037,114.45,7.39,-0.631,Cytoplasm,42.71
+P0229,E. coli,93,10.99,4.98,-0.013,Cytoplasm,46.22
+P0230,Human,262,26.68,7.87,-0.255,Nucleus,48.95
+P0231,Human,487,56.25,5.02,-0.202,Membrane,48.72
+P0232,Human,648,70.37,9.26,-0.368,Cytoplasm,52.11
+P0233,Human,892,98.37,4.23,0.253,Cytoplasm,45.89
+P0234,Mouse,555,62.33,5.16,0.371,Nucleus,48.59
+P0235,E. coli,765,82.67,7.43,-0.013,Secreted,45.45
+P0236,Mouse,91,9.19,9.3,-0.776,Cytoplasm,47.06
+P0237,Human,817,90.14,7.27,-0.104,Secreted,47.27
+P0238,Mouse,1105,125.84,7.64,0.04,Secreted,45.61
+P0239,Human,669,74.04,6.83,-0.01,Cytoplasm,50.0
+P0240,Human,589,67.2,5.26,0.614,Membrane,48.56
+P0241,T. thermophilus,412,47.13,6.06,0.445,Membrane,67.6
+P0242,E. coli,1148,126.83,4.98,-0.329,Nucleus,45.44
+P0243,T. thermophilus,117,11.39,4.88,-0.543,Nucleus,62.33
+P0244,T. thermophilus,401,45.7,7.4,-0.459,Membrane,60.77
+P0245,Mouse,235,23.6,5.12,0.436,Membrane,56.87
+P0246,T. thermophilus,1050,117.9,7.28,0.374,Membrane,60.26
+P0247,Mouse,620,68.5,4.85,-0.077,Secreted,47.96
+P0248,Human,1113,118.45,7.24,-0.835,Nucleus,40.33
+P0249,Human,824,90.13,6.07,0.558,Membrane,53.4
+P0250,Human,703,78.31,8.91,0.522,Secreted,51.49
+P0251,Human,659,72.13,7.29,-0.269,Cytoplasm,44.59
+P0252,Human,306,34.73,8.65,-0.325,Cytoplasm,48.76
+P0253,E. coli,709,76.71,5.67,-0.176,Nucleus,47.1
+P0254,E. coli,847,91.21,6.88,0.513,Secreted,47.37
+P0255,Mouse,1161,127.6,5.33,-0.709,Cytoplasm,44.41
+P0256,Human,694,76.39,6.18,0.381,Membrane,49.72
+P0257,E. coli,1131,123.89,6.41,-0.62,Cytoplasm,43.54
+P0258,Human,1137,126.91,5.71,-0.519,Cytoplasm,43.27
+P0259,Human,665,71.87,4.98,-0.32,Nucleus,47.14
+P0260,Human,571,63.28,4.68,0.239,Cytoplasm,49.25
+P0261,Human,239,26.39,3.5,0.42,Secreted,50.87
+P0262,Human,380,39.46,5.22,-0.121,Cytoplasm,46.39
+P0263,E. coli,1064,115.06,7.74,-0.451,Secreted,48.18
+P0264,E. coli,234,25.76,4.4,0.697,Cytoplasm,49.23
+P0265,E. coli,524,60.61,4.75,-0.471,Secreted,47.09
+P0266,Human,862,95.69,9.49,-0.528,Nucleus,43.64
+P0267,E. coli,349,35.8,5.85,-1.01,Cytoplasm,48.96
+P0268,E. coli,1171,124.14,7.28,0.258,Cytoplasm,44.09
+P0269,Human,807,89.87,7.76,0.087,Cytoplasm,45.28
+P0270,Mouse,111,12.07,7.79,0.667,Nucleus,49.8
+P0271,Mouse,356,40.87,4.52,-0.256,Membrane,48.36
+P0272,Mouse,909,98.67,6.45,0.283,Nucleus,44.06
+P0273,Human,1046,115.59,4.37,-0.272,Nucleus,43.53
+P0274,Mouse,1118,124.25,10.47,0.022,Nucleus,40.24
+P0275,Human,1033,112.96,4.41,-0.959,Nucleus,42.63
+P0276,Human,163,17.29,5.23,0.887,Membrane,51.65
+P0277,Human,897,98.71,5.24,0.015,Nucleus,42.75
+P0278,T. thermophilus,203,23.14,4.56,0.284,Membrane,68.04
+P0279,Human,165,18.13,8.83,-0.042,Secreted,45.9
+P0280,Human,854,95.4,10.43,-0.606,Cytoplasm,46.15
+P0281,Human,615,66.96,6.09,-0.532,Cytoplasm,43.66
+P0282,E. coli,805,86.56,4.82,-0.485,Cytoplasm,48.84
+P0283,Mouse,1033,116.6,3.5,-1.041,Nucleus,43.58
+P0284,T. thermophilus,157,16.36,6.43,0.045,Cytoplasm,62.03
+P0285,Human,670,72.85,6.33,0.177,Secreted,45.73
+P0286,Human,1014,111.44,5.82,-0.581,Nucleus,45.14
+P0287,Mouse,573,63.13,7.13,-0.161,Nucleus,46.41
+P0288,Human,666,72.68,7.39,0.194,Membrane,47.69
+P0289,E. coli,637,70.04,7.28,-0.169,Cytoplasm,49.96
+P0290,E. coli,1096,120.5,6.33,0.049,Membrane,43.94
+P0291,Mouse,135,15.11,5.15,-0.653,Cytoplasm,47.07
+P0292,T. thermophilus,1063,113.39,7.8,0.121,Nucleus,63.62
+P0293,Mouse,994,112.16,6.82,-0.326,Secreted,46.74
+P0294,Human,990,108.68,8.13,1.109,Membrane,50.08
+P0295,Mouse,541,60.38,7.99,-0.281,Secreted,45.99
+P0296,Human,657,70.2,4.67,-0.67,Cytoplasm,40.34
+P0297,E. coli,493,53.52,4.65,0.791,Membrane,48.55
+P0298,Human,361,38.7,5.67,-0.048,Nucleus,49.16
+P0299,Human,1060,118.8,5.22,-0.009,Nucleus,45.38
+P0300,Mouse,646,70.18,7.93,0.176,Cytoplasm,48.31
