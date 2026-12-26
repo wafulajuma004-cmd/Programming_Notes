@@ -1,6 +1,8 @@
 # Django notes: from basics to advanced
 
-Dec 23, 2026 · @Wafula Juma
+Wafula Juma · December 2026
+
+> The Word and PDF versions of these notes are in this folder. They pair with the [SQL notes](../sql_notes/), which cover the database side of what Django's ORM does for you.
 
 ## 1. Introduction
 

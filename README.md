@@ -2,16 +2,17 @@
 
 Teaching notes written to be read and run. Each set comes as markdown (rendered
 here on GitHub), a Word file, a PDF, and — where the material is code — Jupyter
-notebooks with the datasets they need.
+notebooks with the datasets they need. Open any folder and GitHub renders
+its notes.
 
 Wafula Juma · December 2026
 
-| Folder / file | Covers |
+| Folder | Covers |
 | --- | --- |
 | [`data_science_notes/`](data_science_notes/) | Python, statistics, pandas and NumPy, visualisation, SQL, machine learning, deep learning, tools, and six complete projects. Ten notebooks and five practice datasets built around genomics and proteomics examples. |
 | [`statsmodels_notes/`](statsmodels_notes/) | Statistical inference: regression summaries, assumption checks, ANOVA, logistic and count models, mixed effects, robust and quantile regression, multiple testing correction, power analysis and time series forecasting. One notebook, all datasets included. |
-| `Django notes from basics to advanced.*` | Django from installation to deployment. |
-| `SQL notes from basics to advanced.*` | SQL from a first `SELECT` to window functions and query planning. |
+| [`django_notes/`](django_notes/) | Django from installation to deployment: models, views, templates, the ORM, forms, authentication, the admin, REST APIs and testing. |
+| [`sql_notes/`](sql_notes/) | SQL from a first `SELECT` to joins, aggregation, subqueries, CTEs, window functions, indexing and query planning. |
 
 ## Running the notebooks
 

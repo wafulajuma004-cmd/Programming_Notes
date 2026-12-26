@@ -1,6 +1,8 @@
 # SQL notes: from basics to advanced
 
-Dec 23, 2026 · @Wafula Juma
+Wafula Juma · December 2026
+
+> The Word and PDF versions of these notes are in this folder. For using a database from Python, see the [Django notes](../django_notes/) and the SQL section of the [data science notes](../data_science_notes/).
 
 ## 1. Introduction
 
