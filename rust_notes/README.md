@@ -1,0 +1,98 @@
+# Rust notes: from first program to production, with bioinformatics examples
+
+Wafula Juma · December 2026
+
+Interactive notes that follow an eleven-phase Rust developer roadmap. Each phase is a Jupyter notebook
+that runs Rust code cell by cell, so you can read an idea, run it, change it and run it again. The
+examples use DNA, genes, proteins and variants, like the other notes in this repository.
+
+Every notebook was run from top to bottom before it was committed, and the output of that run is saved
+in the file. GitHub shows it, so you can read the notes and see what each cell prints without installing
+anything.
+
+## The notebooks
+
+| Notebook | Roadmap phase | Covers |
+| --- | --- | --- |
+| [`01_rust_fundamentals.ipynb`](notebooks/01_rust_fundamentals.ipynb) | 1 · Rust fundamentals | installing Rust, Cargo and the toolchain, a first program, variables and mutability, data types and operators, functions, control flow, loops, pattern matching, comments and modules |
+| [`02_ownership_and_memory.ipynb`](notebooks/02_ownership_and_memory.ipynb) | 2 · Ownership and memory management | ownership rules, moves, `Copy` and `Clone`, scope and `Drop`, borrowing, `&` and `&mut`, lifetimes, the borrow checker, stack and heap, `Box`, `Rc`, `RefCell`, `Weak`, RAII |
+| [`03_data_structures.ipynb`](notebooks/03_data_structures.ipynb) | 3 · Data structures | `Vec`, `String` and `&str`, `HashMap`, `BTreeMap`, `HashSet`, tuples and arrays, structs, enums, traits, generics, a linked list, trees, graphs with BFS and DFS, `BinaryHeap` with top-k and Dijkstra, a custom collection |
+| `04_error_handling_and_testing.ipynb` | 4 · Error handling and testing | coming next |
+| `05_advanced_rust.ipynb` | 5 · Advanced Rust programming | coming next |
+| `06_concurrency_and_async.ipynb` | 6 · Concurrency and async Rust | coming next |
+| `07_systems_programming.ipynb` | 7 · Systems programming | coming next |
+| `08_backend_and_apis.ipynb` | 8 · Backend and API development | coming next |
+| `09_rust_for_ai.ipynb` | 9 · Rust for AI and machine learning | coming next |
+| `10_production_and_deployment.ipynb` | 10 · Production and deployment | coming next |
+| `11_projects.ipynb` | 11 · Real-world Rust projects | coming next |
+
+Work through them in order: each one builds on the ones before it. Every notebook ends with exercises,
+then a cell holding the answers.
+
+## Setting up
+
+You need three things: Rust, Jupyter, and **evcxr**, the Jupyter kernel that runs Rust.
+
+### 1. Install Rust
+
+Linux, macOS or WSL on Windows:
+
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+source "$HOME/.cargo/env"
+rustc --version
+```
+
+Windows (native): run `rustup-init.exe` from [rustup.rs](https://rustup.rs) and accept the offer to
+install the Visual Studio C++ Build Tools.
+
+### 2. Install Jupyter
+
+```bash
+pip install notebook          # or: pip install jupyterlab
+```
+
+If you use Anaconda, `conda install notebook` works too.
+
+### 3. Install the Rust kernel
+
+```bash
+cargo install --locked evcxr_jupyter     # compiles for a few minutes the first time
+evcxr_jupyter --install                  # registers the "Rust" kernel with Jupyter
+rustup component add rust-src            # lets the kernel offer completions
+```
+
+### 4. Open the notebooks
+
+```bash
+cd rust_notes/notebooks
+jupyter notebook                         # or: jupyter lab
+```
+
+Open a notebook and check the kernel name in the top right says **Rust**. If it says Python, choose
+*Kernel → Change kernel → Rust*. Press **Shift+Enter** to run a cell.
+
+The first cell you run takes a few seconds while the kernel starts and compiles. After that each cell
+compiles in about a second.
+
+## How the notebook kernel differs from a normal Rust program
+
+The kernel compiles each cell and keeps your variables, functions and types alive between cells.
+A few differences follow from that, and the notebooks point them out where they come up:
+
+- **Top-level code.** You can write `let` statements, loops and `println!` at the top level of a cell.
+  In a Cargo project they would go inside `fn main()`.
+- **Showing a value.** A cell whose last line has no semicolon prints that value with `{:?}`.
+- **References inside `{ }`.** The kernel cannot keep a reference in a top-level variable from one cell
+  to the next, so cells that borrow are wrapped in `{ }`. You would not need the braces inside `main`.
+- **Closures.** For the same reason, a closure stored in a top-level variable is written as a small
+  `fn` instead.
+- **Crates.** `:dep rand = "0.9"` in a cell adds a crate, like `cargo add rand` in a project.
+- **Projects that need more than a notebook.** Cargo workspaces, integration tests, procedural macros,
+  web servers and FFI need real project files. Those notebooks explain the idea in cells and give the
+  files and commands to build the project yourself.
+
+## Versions
+
+Run with Rust 1.100.1 and evcxr_jupyter 0.23.0 (December 2026). The examples use the 2024 edition and
+only the standard library unless a notebook says otherwise.
