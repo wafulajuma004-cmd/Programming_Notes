@@ -17,9 +17,9 @@ anything.
 | [`01_rust_fundamentals.ipynb`](notebooks/01_rust_fundamentals.ipynb) | 1 · Rust fundamentals | installing Rust, Cargo and the toolchain, a first program, variables and mutability, data types and operators, functions, control flow, loops, pattern matching, comments and modules |
 | [`02_ownership_and_memory.ipynb`](notebooks/02_ownership_and_memory.ipynb) | 2 · Ownership and memory management | ownership rules, moves, `Copy` and `Clone`, scope and `Drop`, borrowing, `&` and `&mut`, lifetimes, the borrow checker, stack and heap, `Box`, `Rc`, `RefCell`, `Weak`, RAII |
 | [`03_data_structures.ipynb`](notebooks/03_data_structures.ipynb) | 3 · Data structures | `Vec`, `String` and `&str`, `HashMap`, `BTreeMap`, `HashSet`, tuples and arrays, structs, enums, traits, generics, a linked list, trees, graphs with BFS and DFS, `BinaryHeap` with top-k and Dijkstra, a custom collection |
-| `04_error_handling_and_testing.ipynb` | 4 · Error handling and testing | coming next |
-| `05_advanced_rust.ipynb` | 5 · Advanced Rust programming | coming next |
-| `06_concurrency_and_async.ipynb` | 6 · Concurrency and async Rust | coming next |
+| [`04_error_handling_and_testing.ipynb`](notebooks/04_error_handling_and_testing.ipynb) | 4 · Error handling and testing | `Option` and `Result`, combinators, panics, the `?` operator, custom error types, `thiserror` and `anyhow`; unit, integration and doc tests on a real crate ([`projects/seqstats`](projects/seqstats)); test-driven development |
+| [`05_advanced_rust.ipynb`](notebooks/05_advanced_rust.ipynb) | 5 · Advanced Rust programming | lifetimes in depth, trait bounds, supertraits and blanket impls, associated types and consts, closures, iterators, `macro_rules!`, a procedural derive macro ([`projects/field_names`](projects/field_names)), advanced patterns, functional error handling, iterator adapters, zero-cost abstractions |
+| [`06_concurrency_and_async.ipynb`](notebooks/06_concurrency_and_async.ipynb) | 6 · Concurrency and async Rust | threads and scoped threads, channels and pipelines, `Arc<Mutex>`, `RwLock`, atomics, `LazyLock`, Rayon, `Send` and `Sync`, `async`/`await`, a hand-written executor, Tokio tasks, `join!`, `select!`, timeouts, and an async TCP service |
 | `07_systems_programming.ipynb` | 7 · Systems programming | coming next |
 | `08_backend_and_apis.ipynb` | 8 · Backend and API development | coming next |
 | `09_rust_for_ai.ipynb` | 9 · Rust for AI and machine learning | coming next |
@@ -28,6 +28,14 @@ anything.
 
 Work through them in order: each one builds on the ones before it. Every notebook ends with exercises,
 then a cell holding the answers.
+
+Some topics need a real Cargo project rather than a notebook cell. Those live in [`projects/`](projects/),
+each with its own README, and the notebooks load them with `:dep`:
+
+| Project | Used in | Shows |
+| --- | --- | --- |
+| [`seqstats`](projects/seqstats) | notebook 04 | a library with unit tests, integration tests and doc tests (`cargo test`) |
+| [`field_names`](projects/field_names) | notebook 05 | a procedural derive macro built with `syn` and `quote` |
 
 ## Setting up
 
@@ -87,7 +95,10 @@ A few differences follow from that, and the notebooks point them out where they 
   to the next, so cells that borrow are wrapped in `{ }`. You would not need the braces inside `main`.
 - **Closures.** For the same reason, a closure stored in a top-level variable is written as a small
   `fn` instead.
-- **Crates.** `:dep rand = "0.9"` in a cell adds a crate, like `cargo add rand` in a project.
+- **Crates.** `:dep rand = "0.9"` in a cell adds a crate, like `cargo add rand` in a project. Notebooks that
+  use crates add them all in a setup cell at the top, and the first run downloads and compiles them.
+- **Start Jupyter from the `notebooks` folder.** Notebooks 04 and 05 load projects by relative path
+  (`../projects/...`).
 - **Projects that need more than a notebook.** Cargo workspaces, integration tests, procedural macros,
   web servers and FFI need real project files. Those notebooks explain the idea in cells and give the
   files and commands to build the project yourself.

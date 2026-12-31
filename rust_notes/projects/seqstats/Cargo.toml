@@ -1,0 +1,7 @@
+[package]
+name = "seqstats"
+version = "0.1.0"
+edition = "2024"
+description = "Small sequence utilities used to teach error handling and testing (rust_notes, notebook 04)"
+
+[dependencies]

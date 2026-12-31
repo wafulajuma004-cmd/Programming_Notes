@@ -1,0 +1,13 @@
+[package]
+name = "field_names"
+version = "0.1.0"
+edition = "2024"
+description = "A derive macro that lists a struct's field names (rust_notes, notebook 05)"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = "2"
+quote = "1"
+proc-macro2 = "1"
