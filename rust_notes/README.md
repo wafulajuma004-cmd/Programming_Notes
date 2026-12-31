@@ -20,9 +20,9 @@ anything.
 | [`04_error_handling_and_testing.ipynb`](notebooks/04_error_handling_and_testing.ipynb) | 4 · Error handling and testing | `Option` and `Result`, combinators, panics, the `?` operator, custom error types, `thiserror` and `anyhow`; unit, integration and doc tests on a real crate ([`projects/seqstats`](projects/seqstats)); test-driven development |
 | [`05_advanced_rust.ipynb`](notebooks/05_advanced_rust.ipynb) | 5 · Advanced Rust programming | lifetimes in depth, trait bounds, supertraits and blanket impls, associated types and consts, closures, iterators, `macro_rules!`, a procedural derive macro ([`projects/field_names`](projects/field_names)), advanced patterns, functional error handling, iterator adapters, zero-cost abstractions |
 | [`06_concurrency_and_async.ipynb`](notebooks/06_concurrency_and_async.ipynb) | 6 · Concurrency and async Rust | threads and scoped threads, channels and pipelines, `Arc<Mutex>`, `RwLock`, atomics, `LazyLock`, Rayon, `Send` and `Sync`, `async`/`await`, a hand-written executor, Tokio tasks, `join!`, `select!`, timeouts, and an async TCP service |
-| `07_systems_programming.ipynb` | 7 · Systems programming | coming next |
-| `08_backend_and_apis.ipynb` | 8 · Backend and API development | coming next |
-| `09_rust_for_ai.ipynb` | 9 · Rust for AI and machine learning | coming next |
+| [`07_systems_programming.ipynb`](notebooks/07_systems_programming.ipynb) | 7 · Systems programming | processes and pipes, file systems and streaming large files, system calls with `libc`, signals, Unix sockets, memory layout and niches, raw pointers, unsafe Rust and safe abstractions, FFI in both directions ([`projects/ffi_demo`](projects/ffi_demo)) |
+| [`08_backend_and_apis.ipynb`](notebooks/08_backend_and_apis.ipynb) | 8 · Backend and API development | Axum routes, extractors, state and middleware; Actix Web and Rocket compared; PostgreSQL, MySQL and SQLite; SQLx, transactions and Diesel; migrations; connection pools; REST design, token authentication and roles, WebSockets and API tests, all on a working service ([`projects/variant_api`](projects/variant_api)) |
+| [`09_rust_for_ai.ipynb`](notebooks/09_rust_for_ai.ipynb) | 9 · Rust for AI and machine learning | Python modules in Rust with PyO3 ([`projects/seqkit_py`](projects/seqkit_py)), the Claude API from Rust, structured output, a BPE tokenizer and decoding loop, Candle tensors and gradient descent, Linfa k-means, Burn and ONNX Runtime, tool calling, an agent loop, RAG and vector search |
 | `10_production_and_deployment.ipynb` | 10 · Production and deployment | coming next |
 | `11_projects.ipynb` | 11 · Real-world Rust projects | coming next |
 
@@ -36,6 +36,9 @@ each with its own README, and the notebooks load them with `:dep`:
 | --- | --- | --- |
 | [`seqstats`](projects/seqstats) | notebook 04 | a library with unit tests, integration tests and doc tests (`cargo test`) |
 | [`field_names`](projects/field_names) | notebook 05 | a procedural derive macro built with `syn` and `quote` |
+| [`ffi_demo`](projects/ffi_demo) | notebook 07 | C code compiled into a Rust crate with `build.rs`, and a Rust library called from a C program |
+| [`variant_api`](projects/variant_api) | notebook 08 | a REST and WebSocket API with Axum, SQLx, migrations, token auth and 7 API tests |
+| [`seqkit_py`](projects/seqkit_py) | notebook 09 | a Python module written in Rust with PyO3 and maturin |
 
 ## Setting up
 
@@ -97,8 +100,10 @@ A few differences follow from that, and the notebooks point them out where they 
   `fn` instead.
 - **Crates.** `:dep rand = "0.9"` in a cell adds a crate, like `cargo add rand` in a project. Notebooks that
   use crates add them all in a setup cell at the top, and the first run downloads and compiles them.
-- **Start Jupyter from the `notebooks` folder.** Notebooks 04 and 05 load projects by relative path
-  (`../projects/...`).
+- **Start Jupyter from the `notebooks` folder.** Notebooks 04, 05, 07 and 08 load projects by relative
+  path (`../projects/...`).
+- **Language-model examples run offline.** Notebook 09 uses the official `anthropic` crate with its mock
+  HTTP client, so it needs no API key and costs nothing; it also shows the change that calls the real API.
 - **Projects that need more than a notebook.** Cargo workspaces, integration tests, procedural macros,
   web servers and FFI need real project files. Those notebooks explain the idea in cells and give the
   files and commands to build the project yourself.

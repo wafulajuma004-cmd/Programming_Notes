@@ -1,0 +1,12 @@
+[package]
+name = "ffi_demo"
+version = "0.1.0"
+edition = "2024"
+description = "Rust calling C and C calling Rust (rust_notes, notebook 07)"
+
+[lib]
+# rlib: used by Rust code and tests; cdylib: a shared library that C programs can link
+crate-type = ["rlib", "cdylib"]
+
+[build-dependencies]
+cc = "1"
