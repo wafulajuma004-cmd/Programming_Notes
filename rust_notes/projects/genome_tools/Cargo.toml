@@ -1,0 +1,30 @@
+# A Cargo workspace: several crates that share one Cargo.lock and one target/ folder.
+[workspace]
+resolver = "3"
+members = ["crates/kmer-core", "crates/kmer-cli"]
+
+# Settings every member can inherit with `version.workspace = true`, etc.
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+kmer-core = { path = "crates/kmer-core" }
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+
+# Release builds: smaller and faster binaries, at the cost of longer compile times.
+[profile.release]
+lto = "thin"          # optimise across crate boundaries
+codegen-units = 1     # fewer, larger compilation units optimise better
+panic = "abort"       # no unwinding machinery
+strip = "symbols"     # smaller binary
+
+# For profiling: release speed, but keep the debug symbols profilers need.
+[profile.profiling]
+inherits = "release"
+debug = true
+strip = "none"

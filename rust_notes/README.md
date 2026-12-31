@@ -7,7 +7,7 @@ that runs Rust code cell by cell, so you can read an idea, run it, change it and
 examples use DNA, genes, proteins and variants, like the other notes in this repository.
 
 Every notebook was run from top to bottom before it was committed, and the output of that run is saved
-in the file. GitHub shows it, so you can read the notes and see what each cell prints without installing
+in the file. Timings in notebook 10 will differ on your machine; everything else should match. GitHub shows it, so you can read the notes and see what each cell prints without installing
 anything.
 
 ## The notebooks
@@ -23,8 +23,8 @@ anything.
 | [`07_systems_programming.ipynb`](notebooks/07_systems_programming.ipynb) | 7 · Systems programming | processes and pipes, file systems and streaming large files, system calls with `libc`, signals, Unix sockets, memory layout and niches, raw pointers, unsafe Rust and safe abstractions, FFI in both directions ([`projects/ffi_demo`](projects/ffi_demo)) |
 | [`08_backend_and_apis.ipynb`](notebooks/08_backend_and_apis.ipynb) | 8 · Backend and API development | Axum routes, extractors, state and middleware; Actix Web and Rocket compared; PostgreSQL, MySQL and SQLite; SQLx, transactions and Diesel; migrations; connection pools; REST design, token authentication and roles, WebSockets and API tests, all on a working service ([`projects/variant_api`](projects/variant_api)) |
 | [`09_rust_for_ai.ipynb`](notebooks/09_rust_for_ai.ipynb) | 9 · Rust for AI and machine learning | Python modules in Rust with PyO3 ([`projects/seqkit_py`](projects/seqkit_py)), the Claude API from Rust, structured output, a BPE tokenizer and decoding loop, Candle tensors and gradient descent, Linfa k-means, Burn and ONNX Runtime, tool calling, an agent loop, RAG and vector search |
-| `10_production_and_deployment.ipynb` | 10 · Production and deployment | coming next |
-| `11_projects.ipynb` | 11 · Real-world Rust projects | coming next |
+| [`10_production_and_deployment.ipynb`](notebooks/10_production_and_deployment.ipynb) | 10 · Production and deployment | Cargo workspaces, a clap CLI, multi-stage Docker builds, systemd, GitHub Actions CI, Criterion benchmarks, profiling, memory and CPU optimisation with Rayon, `cargo audit` and `cargo deny`, secure coding, `tracing` logs and monitoring, production debugging ([`projects/genome_tools`](projects/genome_tools)) |
+| [`11_projects.ipynb`](notebooks/11_projects.ipynb) | 11 · Real-world Rust projects | thirteen projects with a working core and extensions: FASTQ CLI, compression tool, JSON parser, password vault, REST API, thread-pool web server, URL shortener, log-structured key-value store, mini shell, consistent hashing, framed TCP service, inference engine, provenance blockchain |
 
 Work through them in order: each one builds on the ones before it. Every notebook ends with exercises,
 then a cell holding the answers.
@@ -39,6 +39,7 @@ each with its own README, and the notebooks load them with `:dep`:
 | [`ffi_demo`](projects/ffi_demo) | notebook 07 | C code compiled into a Rust crate with `build.rs`, and a Rust library called from a C program |
 | [`variant_api`](projects/variant_api) | notebook 08 | a REST and WebSocket API with Axum, SQLx, migrations, token auth and 7 API tests |
 | [`seqkit_py`](projects/seqkit_py) | notebook 09 | a Python module written in Rust with PyO3 and maturin |
+| [`genome_tools`](projects/genome_tools) | notebook 10 | a workspace with a library, a CLI, a Criterion benchmark, a Dockerfile, a CI workflow and `cargo-deny` settings |
 
 ## Setting up
 
@@ -100,7 +101,7 @@ A few differences follow from that, and the notebooks point them out where they 
   `fn` instead.
 - **Crates.** `:dep rand = "0.9"` in a cell adds a crate, like `cargo add rand` in a project. Notebooks that
   use crates add them all in a setup cell at the top, and the first run downloads and compiles them.
-- **Start Jupyter from the `notebooks` folder.** Notebooks 04, 05, 07 and 08 load projects by relative
+- **Start Jupyter from the `notebooks` folder.** Notebooks 04, 05, 07, 08 and 10 load projects by relative
   path (`../projects/...`).
 - **Language-model examples run offline.** Notebook 09 uses the official `anthropic` crate with its mock
   HTTP client, so it needs no API key and costs nothing; it also shows the change that calls the real API.
